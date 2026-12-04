@@ -24,7 +24,7 @@ export default function AboutPage() {
             <div className="about-numbers" aria-label="Destaques da ICR3">
               <div><strong>30+</strong><span>anos de experiência</span></div>
               <div><strong>Brasil</strong><span>atendimento nacional</span></div>
-              <div><strong>360°</strong><span>venda, suporte e pós-venda</span></div>
+              <div><strong>Completo</strong><span>venda, suporte e pós-venda</span></div>
             </div>
           </div>
           <figure className="about-feature-image">

@@ -1,11 +1,11 @@
 import React from 'react';
 import '../styles/home.css';
-import videoHome from '../assets/icr3-optimized.mp4';
+import videoHome from '../assets/icr3-principal-teste.mp4';
 import { useNavigate } from 'react-router-dom';
 
 import logo1 from '../assets/logos/Logo aro .png';
 import logo4 from '../assets/logos/Logo huazheng.png';
-import logo5 from '../assets/logos/Logo IQT - cfr.png';
+import logo5 from '../assets/logos/iqt-2026.jpeg';
 import logo7 from '../assets/logos/Logo Kem Kyoto.png';
 import logo8 from '../assets/logos/Logo Tanaka .png';
 import logo9 from '../assets/logos/Logo yateks .png';
@@ -26,7 +26,8 @@ const logos = [
   logo12,
   logo13,
   '/logos/scion-logo.jpg',
-  '/logos/ckic-logo.jpg'
+  '/logos/ckic-logo.jpg',
+  '/logos/iludest.jpeg'
 ];
 
 export default function HomePage() {
@@ -82,7 +83,7 @@ const handleSaibaMaisClick = () => {
           <div className="about-highlights" aria-label="Diferenciais da ICR3">
             <div><strong>30+</strong><span>anos de experiência</span></div>
             <div><strong>Brasil</strong><span>atendimento nacional</span></div>
-            <div><strong>360°</strong><span>venda, suporte e pós-venda</span></div>
+            <div><strong>Completo</strong><span>venda, suporte e pós-venda</span></div>
           </div>
         </div>
       </section>

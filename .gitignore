@@ -163,3 +163,5 @@ yarn-debug.log*
 yarn-error.log*
 
 public/catalogos/catalogo equipamentos.pdf"src/assets/homedestaque.mp4" 
+
+.vercel

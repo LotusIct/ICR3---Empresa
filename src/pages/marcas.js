@@ -44,7 +44,7 @@ export default function Marcas() {
       <section className="catalogos-feature">
         <div><span className="section-kicker">Materiais técnicos</span><h2>Catálogos ICR3</h2><p>Consulte nosso portfólio completo de equipamentos e materiais de referência certificados.</p></div>
         <div className="catalogos-actions">
-          <a href="/catalogos/equipamentos-2026.pdf" target="_blank" rel="noopener noreferrer">Catálogo de equipamentos <span>↗</span></a>
+          <a href="/catalogos/equipamentos-geral-outubro-2026.pdf" target="_blank" rel="noopener noreferrer">Catálogo de equipamentos <span>↗</span></a>
           <a href="/catalogos/CATÁLOGO MRC - ARO e CANNON.pdf.pdf" target="_blank" rel="noopener noreferrer">Catálogo MRC <span>↗</span></a>
         </div>
       </section>
@@ -69,12 +69,13 @@ export default function Marcas() {
           {marcasFiltradas.map((marca, index) => (
             <article key={marca.id} className="marca-card">
               <span className="marca-index">{String(index + 1).padStart(2, '0')}</span>
-              <Link to={`/marcas/${marca.id}`} className="link-marca" aria-label={`Conheça os produtos ${marca.nome}`}>
+              <Link to={`/marcas/${marca.id}`} className="link-marca" aria-label={`Conheça a marca ${marca.nome}`}>
                 <img src={marca.logo || `/logos/${marca.id}-logo.png`} alt={`Logo ${marca.nome}`} className="marca-logo" loading="lazy" decoding="async" />
               </Link>
               <div className="marca-card-info"><div><span>{marca.categoria}</span><h3>{marca.nome}</h3></div></div>
+              {marca.produtos.length === 0 && <p>Produtos ainda não disponíveis no site.</p>}
               <div className="marca-card-actions">
-                <Link to={`/marcas/${marca.id}`} className="marca-products-link">Ver produtos <span className="product-arrow" aria-hidden="true">↗</span></Link>
+                <Link to={`/marcas/${marca.id}`} className="marca-products-link">{marca.produtos.length ? 'Ver produtos' : 'Conheça a marca'} <span className="product-arrow" aria-hidden="true">↗</span></Link>
                 {marca.catalogo && <a href={marca.catalogo} className="botao-catalogo" target="_blank" rel="noopener noreferrer">Baixar catálogo <FaDownload aria-hidden="true" /></a>}
               </div>
             </article>

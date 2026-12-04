@@ -106,13 +106,14 @@
       {
         "id": "cfr",
         "nome": "CFR",
-        "logo": "/logos/Logo IQT - cfr.png",
-        "catalogo": "/catalogos/iqt-2026.pdf",
+        "logo": "/logos/iqt-2026.jpeg",
+        "catalogo": "/catalogos/iqt-xlm-outubro-2026.pdf",
         "produtos": [
           {
             "nome": "Analisador de Número de Cetano - IQT",
             "imagem": "/produtos/crf/iqt.webp",
-            "descricaoImagem": "/descricao/crf/51.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/51.webp",
+            "catalogo": "/catalogos/iqt-xlm-outubro-2026.pdf"
           }
         ]
       },
@@ -125,47 +126,74 @@
           {
             "nome": "Analisador de Fibras Automático Modelo - F2000",
             "imagem": "/produtos/hanon/hanon (6).webp",
-            "descricaoImagem": "/descricao/hanon/hannon (1).webp"
+            "descricaoImagem": "/descricao/hanon/f2000-2026.png"
           },
           {
             "nome": "Analisador Automático de Nitrogênio/Proteína Kjeldahl Modelo K1160",
             "imagem": "/produtos/hanon/hanon (4).webp",
-            "descricaoImagem": "/descricao/hanon/hannon (2).webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/75.webp"
           },
           {
             "nome": "Analisador Automático de Nitrogênio/Proteína Kjeldahl Modelo K1100F",
             "imagem": "/produtos/hanon/hanon (3).webp",
-            "descricaoImagem": "/descricao/hanon/hannon (3).webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/76.webp"
           },
           {
             "nome": "Analisador Automático de Nitrogênio/Proteína Kjeldahl Modelo - K9860",
             "imagem": "/produtos/hanon/hanon (2).webp",
-            "descricaoImagem": "/descricao/hanon/hannon (4).webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/77.webp"
           },
           {
             "nome": "Unidade Automática de Destilação Kjeldahl Modelo - K9840",
             "imagem": "/produtos/hanon/hanon (1).webp",
-            "descricaoImagem": "/descricao/hanon/hannon (5).webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/78.webp"
+          },
+          {
+            "nome": "Analisador Kjeldahl Automático Modelo K2025",
+            "imagem": "/produtos/hanon/hanon (7).jpeg",
+            "descricaoImagem": "/descricao/hanon/k2025-2026.png"
           },
           {
             "nome": "Digestor Kjeldahl Modelo - SH420F",
             "imagem": "/produtos/hanon/hanon (9).webp",
-            "descricaoImagem": "/descricao/hanon/hannon (6).webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/79.webp"
           },
           {
             "nome": "Digestor Kjeldahl Modelo - SH220F",
             "imagem": "/produtos/hanon/hanon (8).webp",
-            "descricaoImagem": "/descricao/hanon/hannon (7).webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/80.webp"
           },
           {
             "nome": "Digestor Kjeldahl Automático Modelos - SH520/SH508",
             "imagem": "/produtos/hanon/hanon (10).webp",
-            "descricaoImagem": "/descricao/hanon/hannon (8).webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/81.webp"
           },
           {
             "nome": "Analisador de Nitrogênio e Proteína (Método Dumas) D50/D200",
             "imagem": "/produtos/hanon/hanon (5).webp",
-            "descricaoImagem": "/descricao/hanon/hannon (9).webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/84.webp"
+          },
+          {
+            "nome": "Extrator de Gordura SOX406",
+            "imagem": "/produtos/hanon/sox406-white.jpeg",
+            "imagemEscala": 1.18,
+            "especificacoes": {
+              "titulo": "Analisador de Gordura",
+              "modelo": "SOX406",
+              "destaques": [
+                "Sistema de extração Soxhlet para determinação de gordura e compostos orgânicos solúveis.",
+                "Extrações rápidas e controladas com recuperação do solvente.",
+                "Indicado para amostras sólidas e semissólidas.",
+                "Aplicações em alimentos, rações, produtos farmacêuticos, solos, lodos, polímeros, fibras e produtos petroquímicos."
+              ],
+              "resumo": "Solução para análises de gordura com operação controlada e recuperação eficiente do solvente."
+            },
+            "descricaoImagem": "/folders/equipamentos-2026-junho/82.webp"
+          },
+          {
+            "nome": "Analisador de Gordura SOX606",
+            "imagem": "/produtos/hanon/sox606.png",
+            "descricaoImagem": "/folders/equipamentos-2026-junho/page-86.png"
           }
         ]
       },
@@ -178,7 +206,7 @@
           {
             "nome": "Estação de Trabalho para Digestão por Micro-Ondas - Modelo Tank 40",
             "imagem": "/produtos/sineo/sineo.webp",
-            "descricaoImagem": "/descricao/sineo/sineo tank-40.webp"
+            "descricaoImagem": "/descricao/sineo/tank-40-2026.png"
           }
         ]
       },
@@ -186,27 +214,27 @@
         "id": "zahm",
         "nome": "ZAHM & NAGEL Company Incorporated",
         "logo": "/logos/Logo zahm .png",
-        "catalogo": "/catalogos/zahms.pdf",
+        "catalogo": "/catalogos/equipamentos-geral-outubro-2026.pdf",
         "produtos": [
           {
-            "nome": "Analisador de Carbnação em tanques - Zahm SS-60",
+            "nome": "Analisador de Carbonatação em Tanques Zahm SS-60",
             "imagem": "/produtos/zahm/Zahm  (1).webp",
-            "descricaoImagem": "/descricao/zahm/16.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/59.webp"
           },
           {
-            "nome": "Dispositivo de Perfuração Computadorizada",
+            "nome": "Dispositivo de Perfuração Computadorizada Zahm",
             "imagem": "/produtos/zahm/Zahm  (2).webp",
-            "descricaoImagem": "/descricao/zahm/19.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/62.webp"
           },
           {
-            "nome": "Analisador de Pureza CO2 - Zahn Series 10000",
+            "nome": "Analisador de Pureza de CO₂ Zahm Series 10000",
             "imagem": "/produtos/zahm/Zahm .webp",
-            "descricaoImagem": "/descricao/zahm/18.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/61.webp"
           },
           {
-            "nome": "Analizador de Volume de Gás em Embalagens Fechadas - Modelo DT Penetrante",
+            "nome": "Analisador de Volume de Gás em Embalagens Fechadas Zahm DT Penetrante",
             "imagem": "/produtos/zahm/Zahm.webp",
-            "descricaoImagem": "/descricao/zahm/17.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/60.webp"
           }
         ]
       },
@@ -214,47 +242,47 @@
         "id": "kem",
         "nome": "KEM Kyoto Electronics Manufact. Co. Ltd.",
         "logo": "/logos/Logo Kem Kyoto.png",
-        "catalogo": null,
+        "catalogo": "/catalogos/kem-kyoto-2026.pdf",
         "produtos": [
           {
-            "nome": "Titulador Potenciométrico",
+            "nome": "Titulador Potenciométrico AT-710M/710B/710S",
             "imagem": "/produtos/kem/Kem Kyoto at710 png (1).webp",
-            "descricaoImagem": "/descricao/kem/24.webp"
+            "descricaoImagem": "/folders/kem-kyoto-2026/page-06.jpeg"
           },
           {
-            "nome": "Densímetro Portátil Digital",
+            "nome": "Densímetro Portátil Digital DA-130N",
             "imagem": "/produtos/kem/Kem kyoto da 130  (1).webp",
-            "descricaoImagem": "/descricao/kem/29.webp"
+            "descricaoImagem": "/folders/kem-kyoto-2026/page-02.jpeg"
           },
           {
-            "nome": "Densímetro Digital",
-            "imagem": "/produtos/kem/Kem kyoto da 650  (1).webp",
-            "descricaoImagem": "/descricao/kem/22.webp"
+            "nome": "Densímetro Portátil Digital DA-135",
+            "imagem": "/produtos/kem/da-135.jpeg",
+            "descricaoImagem": "/folders/kem-kyoto-2026/page-01.jpeg"
           },
           {
-            "nome": "Refratômetro Digital",
+            "nome": "Densímetro Digital de Bancada DA-860/850/840",
             "imagem": "/produtos/kem/Kem Kyoto da 860  (1).webp",
-            "descricaoImagem": "/descricao/kem/28.webp"
+            "descricaoImagem": "/folders/kem-kyoto-2026/page-03.jpeg"
           },
           {
-            "nome": "Karl Fisher Coulométrico",
+            "nome": "Karl Fisher Coulométrico MKC-710B/710M/710D/710S",
             "imagem": "/produtos/kem/Kem Kyoto mkc 710 (1).webp",
             "descricaoImagem": "/descricao/kem/26.webp"
           },
           {
-            "nome": "Karl Fisher Híbrido - Volumétrico e Columétrico",
+            "nome": "Karl Fisher Híbrido Volumétrico e Coulométrico MKH 710M",
             "imagem": "/produtos/kem/Kem Kyoto mkh710 (1).webp",
-            "descricaoImagem": "/descricao/kem/27.webp"
+            "descricaoImagem": "/folders/kem-kyoto-2026/page-04.jpeg"
           },
           {
-            "nome": "Karl Fisher Volumétrico",
+            "nome": "Karl Fisher Volumétrico MKV-710B/710D/710M/710S",
             "imagem": "/produtos/kem/Kem Kyoto mkv 710png (1).webp",
-            "descricaoImagem": "/descricao/kem/25.webp"
+            "descricaoImagem": "/folders/kem-kyoto-2026/page-05.jpeg"
           },
           {
-            "nome": "Refratômetro Digital",
+            "nome": "Refratômetro Digital RA620/RA600",
             "imagem": "/produtos/kem/Kem Kyoto ra620  (2).webp",
-            "descricaoImagem": "/descricao/kem/23.webp"
+            "descricaoImagem": "/folders/kem-kyoto-2026/page-07.jpeg"
           }
         ]
       },
@@ -262,82 +290,88 @@
         "id": "cannon",
         "nome": "Cannon Instrument Company",
         "logo": "/logos/cannon-logo.jpg",
-        "catalogo": "/catalogos/cannon-2026.pdf",
+        "catalogo": "/catalogos/cannon.pdf",
         "produtos": [
           {
-            "nome": "Simulador de Partida a Frio",
+            "nome": "Simulador de Partida a Frio CCS-G6",
             "imagem": "/produtos/cannon/css cannon.webp",
-            "descricaoImagem": "/descricao/cannon/7.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/06.webp"
           },
           {
-            "nome": "Viscosímetro Mini Rotativo Semiautomático",
+            "nome": "Viscosímetro Mini Rotativo Semiautomático CMRV-4500",
             "imagem": "/produtos/cannon/Cannon cmrv 4500.webp",
-            "descricaoImagem": "/descricao/cannon/13.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/09.webp"
           },
           {
-            "nome": "Mini Rotary",
+            "nome": "Viscosímetro Mini Rotary CMRV-5000",
             "imagem": "/produtos/cannon/Cannon cmrv5000 .webp",
-            "descricaoImagem": "/descricao/cannon/12.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/08.webp"
           },
           {
-            "nome": "Viscosímetro Capilar Multicélula",
+            "nome": "Viscosímetro Capilar Multicélula HTHS Série II",
             "imagem": "/produtos/cannon/Cannon hths .webp",
-            "descricaoImagem": "/descricao/cannon/15.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/11.webp"
           },
           {
-            "nome": "Viscosímetro de Bancada Automático",
+            "nome": "Viscosímetro de Bancada Automático miniPV",
             "imagem": "/produtos/cannon/Cannon minipv .webp",
-            "descricaoImagem": "/descricao/cannon/18.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/14.webp"
           },
           {
-            "nome": "Viscosímetro de Bancada Automático",
+            "nome": "Viscosímetro de Bancada Automático miniPV-H",
             "imagem": "/produtos/cannon/Cannon minipvh .webp",
-            "descricaoImagem": "/descricao/cannon/20.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/16.webp"
           },
           {
-            "nome": "Viscosímetro de Bancada Automático",
+            "nome": "Viscosímetro de Bancada Automático miniPV-HX",
             "imagem": "/produtos/cannon/Cannon minipvhx.webp",
-            "descricaoImagem": "/descricao/cannon/19.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/15.webp"
           },
           {
-            "nome": "Viscosímetro de Bancada Automático",
+            "nome": "Viscosímetro de Bancada Automático miniPV-X",
             "imagem": "/produtos/cannon/Cannon minipvx .webp",
-            "descricaoImagem": "/descricao/cannon/21.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/17.webp"
           },
           {
-            "nome": "Viscosímetro Cinemático Automatizado Portátil",
+            "nome": "Viscosímetro Cinemático Automatizado Portátil SimpleVIS",
             "imagem": "/produtos/cannon/Cannon simplevisplus.webp",
-            "descricaoImagem": "/descricao/cannon/16.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/12.webp"
           },
           {
-            "nome": "Viscosímetro Cinemático Automatizado Portátil com Resfriamento Ativo",
+            "nome": "Viscosímetro Cinemático Automatizado Portátil com Resfriamento Ativo SimpleVIS+",
             "imagem": "/produtos/cannon/Cannon simplevis.webp",
-            "descricaoImagem": "/descricao/cannon/17.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/13.webp"
           },
           {
-            "nome": "Viscosímetro Rotacional",
+            "nome": "Viscosímetro Rotacional TESC-2983",
             "imagem": "/produtos/cannon/viscorot1.webp",
-            "descricaoImagem": "/descricao/cannon/5.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/04.webp"
           },
           {
-            "nome": "Viscosímetro Rotacional",
+            "nome": "Viscosímetro Rotacional TESC-5133",
             "imagem": "/produtos/cannon/viscorot2.webp",
-            "descricaoImagem": "/descricao/cannon/6.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/05.webp"
           },
           {
-            "nome": "Viscosímetro",
+            "nome": "Viscosímetro UltraVis 192",
             "imagem": "/produtos/cannon/Cannon ultravis_.webp",
-            "descricaoImagem": "/descricao/cannon/14.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/10.webp"
           },
           {
-            "nome": "Viscos. Rot. de Pá Termoelétrico para Asfalto",
+            "nome": "Viscosímetro Rotacional de Pá Termoelétrico para Asfalto TE-DPV",
             "imagem": "/produtos/cannon/cannon-new-img.webp",
-            "descricaoImagem": "/descricao/cannon/cannon-new.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/18.webp"
           },
           {
-            "nome": "Reômetro de Viga em Flexão Termoelétrico",
+            "nome": "Reômetro de Viga em Flexão Termoelétrico TE-BBR SD",
             "imagem": "/produtos/cannon/cannon-new-img1.webp",
-            "descricaoImagem": "/descricao/cannon/cannon-new1.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/19.webp"
+          },
+          {
+            "nome": "Viscosímetro Automático CAV 5 Family",
+            "imagem": "/produtos/cannon/cav-5-family-clean.png",
+            "descricaoImagem": "/folders/equipamentos-2026-junho/02.webp",
+            "catalogo": "/catalogos/cannon-2026.pdf"
           }
         ]
       },
@@ -348,14 +382,14 @@
         "catalogo": "/catalogos/yateks.pdf",
         "produtos": [
           {
-            "nome": "Analisador Multi-Parâmetro de ÔLEO",
+            "nome": "Analisador Multi-Parâmetro de Óleo YPF-15",
             "imagem": "/produtos/yatecks/Ypf 15 yateks  .webp",
-            "descricaoImagem": "/descricao/yateks/14.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/53.webp"
           },
           {
-            "nome": "Contador Portátil de Partículas de Óleo",
+            "nome": "Contador Portátil de Partículas de Óleo YJS-150",
             "imagem": "/produtos/yatecks/Yjs 150 yateks (1).webp",
-            "descricaoImagem": "/descricao/yateks/15.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/54.webp"
           }
         ]
       },
@@ -366,9 +400,9 @@
         "catalogo": "/catalogos/huazeng.pdf",
         "produtos": [
           {
-            "nome": "Rigidez Dielétrica",
+            "nome": "Analisador de Rigidez Dielétrica HZJQ-X1",
             "imagem": "/produtos/huazheng/HZJQ-X1.webp",
-            "descricaoImagem": "/descricao/huazeng/11.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/50.webp"
           }
         ]
       },
@@ -379,54 +413,74 @@
         "catalogo": "/catalogos/tanaka.pdf",
         "produtos": [
           {
-            "nome": "Ponto de Anilina",
+            "nome": "Ponto de Anilina AAP-6",
             "imagem": "/produtos/tanaka/Aap 6 Tanaka .webp",
-            "descricaoImagem": "/descricao/tanaka/7.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/43.webp"
           },
           {
-            "nome": "Colorímetro Automático para Produtos de Petróleo",
+            "nome": "Colorímetro Automático para Produtos de Petróleo ACL-3",
             "imagem": "/produtos/tanaka/Acl3 Tanaka .webp",
-            "descricaoImagem": "/descricao/tanaka/10.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/48.webp"
           },
           {
-            "nome": "Ponto de Fulgor Cleveland",
+            "nome": "Ponto de Fulgor Cleveland ACO-100",
             "imagem": "/produtos/tanaka/Aco100 Tanaka .webp",
-            "descricaoImagem": "/descricao/tanaka/4.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/40.webp"
           },
           {
-            "nome": "Ponto de Fulgor Pensky-Martens",
+            "nome": "Ponto de Fulgor Pensky-Martens APM-100",
             "imagem": "/produtos/tanaka/Apm100 Tanaka .webp",
-            "descricaoImagem": "/descricao/tanaka/3.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/39.webp"
           },
           {
-            "nome": "Ponto de Fulgor TAG",
+            "nome": "Ponto de Fulgor TAG ATG-100W",
             "imagem": "/produtos/tanaka/ATG100.webp",
-            "descricaoImagem": "/descricao/tanaka/8.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/44.webp"
           },
           {
-            "nome": "Destilador Atmosférico",
+            "nome": "Destilador Atmosférico AD-7",
             "imagem": "/produtos/tanaka/Foto ad7 Tanaka .webp",
-            "descricaoImagem": "/descricao/tanaka/2.webp"
+            "descricaoImagem": "/descricao/tanaka/ad-7-2026.png"
           },
           {
-            "nome": "Analisador de Enxofre SDXRF (12 posições)",
+            "nome": "Analisador de Enxofre SDXRF RX-630SA (12 posições)",
             "imagem": "/produtos/tanaka/Rx630 Tanaka .webp",
-            "descricaoImagem": "/descricao/tanaka/9.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/47.webp"
           },
           {
-            "nome": "Ponto de Entupimento",
+            "nome": "Ponto de Entupimento AFP-300",
             "imagem": "/produtos/tanaka/AFP 300 (1).webp",
-            "descricaoImagem": "/descricao/tanaka/tanaka entupimento.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/41.webp"
           },
           {
-            "nome": "Ponto de Fluidez e Névoa",
+            "nome": "Ponto de Fluidez e Névoa MPC-6",
             "imagem": "/produtos/tanaka/Mpc 6 (1).webp",
-            "descricaoImagem": "/descricao/tanaka/6.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/42.webp"
           },
           {
-            "nome": "Ponto de Fulgor em Copo Fechado de Pequena Escala",
+            "nome": "Ponto de Fulgor em Copo Fechado de Pequena Escala ASC-8c / ASC-8h",
             "imagem": "/produtos/tanaka/tanaka46.webp",
-            "descricaoImagem": "/descricao/tanaka/46.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/45.webp"
+          },
+          {
+            "nome": "Analisador de Micro Resíduo de Carbono ACR-100M",
+            "imagem": "/produtos/tanaka/acr-100m.jpeg",
+            "imagemEscala": 1.22,
+            "especificacoes": {
+              "titulo": "Micro Resíduo de Carbono",
+              "modelo": "ACR-100M",
+              "norma": "ASTM D4530",
+              "destaques": [
+                "Até 12 amostras simultâneas com recipientes pequenos ou médios, ou 6 amostras com recipientes grandes.",
+                "Temperatura de operação: ambiente até 500 °C.",
+                "Display LCD touchscreen para operação simples e intuitiva.",
+                "Conexão com balança eletrônica compatível para importar massas e calcular o resultado automaticamente.",
+                "Intertravamento de segurança que impede o início do ensaio sem a tampa corretamente posicionada.",
+                "Histórico dos 6 últimos ensaios e conectividade por SD Card, Ethernet e RS-232C."
+              ],
+              "resumo": "Mais produtividade, segurança e praticidade na determinação de micro resíduo de carbono."
+            },
+            "descricaoImagem": "/folders/equipamentos-2026-junho/49.webp"
           }
         ]
       },
@@ -437,19 +491,19 @@
         "catalogo": "/catalogos/roget.pdf",
         "produtos": [
           {
-            "nome": "Espectrômetro de Alto Desempenho para Análise de Óleo",
+            "nome": "Espectrômetro de Alto Desempenho para Análise de Óleo OA800H",
             "imagem": "/produtos/roget/roget1.webp",
-            "descricaoImagem": "/descricao/roget/roget1-equip.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/72.webp"
           },
           {
-            "nome": "Espectrômetro de Análise Precisa de Óleo",
+            "nome": "Espectrômetro de Análise Precisa de Óleo OA800P",
             "imagem": "/produtos/roget/roget2.webp",
-            "descricaoImagem": "/descricao/roget/roget2-equip.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/70.webp"
           },
           {
-            "nome": "Espectrômetro Móvel de Análise de Óleo",
+            "nome": "Espectrômetro Móvel de Análise de Óleo OA800M",
             "imagem": "/produtos/roget/roget3.webp",
-            "descricaoImagem": "/descricao/roget/roget3-equip.webp"
+            "descricaoImagem": "/folders/equipamentos-2026-junho/71.webp"
           }
         ]
       },
@@ -457,17 +511,56 @@
         "id": "scion",
         "nome": "SCION Instruments",
         "logo": "/logos/scion-logo.jpg",
-        "catalogo": null,
+        "catalogo": "/catalogos/equipamentos-geral-outubro-2026.pdf",
         "produtos": [
           {
-            "nome": "Cromatógrafo a Gás SCION - Sistema 1",
-            "imagem": "/produtos/scion/scion-gc-1.jpg",
-            "descricaoImagem": null
+            "nome": "Cromatógrafo a Gás SCION 8300 GC",
+            "imagem": "/produtos/scion/scion-8300-gc-clean.jpeg",
+            "especificacoes": {
+              "titulo": "Cromatógrafo a Gás",
+              "modelo": "SCION 8300 GC",
+              "destaques": [
+                "Design compacto com apenas 32 cm de largura, ideal para laboratórios com espaço limitado.",
+                "Arquitetura de dois canais, com suporte para até 2 injetores e 2 detectores, incluindo espectrômetro de massas.",
+                "Forno de alta velocidade com rampa de aquecimento de até 170 °C por minuto.",
+                "Tela touchscreen colorida de alta resolução com 10 polegadas e suporte para 16 idiomas.",
+                "Controle eletrônico de fluxo com 3 canais e resolução de pressão de 0,001 psi.",
+                "Compatível com automação por software CompassCDS e amostradores SCION 8400PRO e 8410PRO."
+              ],
+              "resumo": "Plataforma compacta e configurável para análises cromatográficas de alta precisão e produtividade."
+            },
+            "descricaoImagem": "/folders/equipamentos-2026-junho/page-56.png"
           },
           {
-            "nome": "Cromatógrafo a Gás SCION - Sistema 2",
-            "imagem": "/produtos/scion/scion-gc-2.jpg",
-            "descricaoImagem": null
+            "nome": "Cromatógrafo a Gás SCION 8500 GC",
+            "imagem": "/produtos/scion/scion-8500-gc-clean.jpeg",
+            "especificacoes": {
+              "titulo": "Cromatógrafo a Gás",
+              "modelo": "SCION 8500 GC",
+              "destaques": [
+                "Plataforma versátil e configurável para aplicações analíticas simples ou complexas.",
+                "Arquitetura de três canais, com suporte para até 3 injetores e 4 detectores, incluindo espectrômetro de massas.",
+                "Forno de alta velocidade com rampa de aquecimento de até 150 °C por minuto.",
+                "Tela touchscreen colorida de alta resolução com 10 polegadas e suporte para 16 idiomas.",
+                "Controle eletrônico de fluxo com até 21 canais e resolução de pressão de 0,001 psi.",
+                "Permite integrar amostradores, válvulas, forno de válvulas, backflush e troca de colunas, com controle pelo CompassCDS."
+              ],
+              "resumo": "Solução robusta para alta flexibilidade, produtividade e operação contínua em diferentes segmentos laboratoriais."
+            },
+            "descricaoImagem": "/folders/equipamentos-2026-junho/page-57.png"
+          },
+          {
+            "nome": "Cromatógrafo para Análise de Biodiesel",
+            "imagem": "/produtos/scion-8500-gc.jpeg",
+            "descricaoImagem": "/folders/equipamentos-2026-junho/page-58.png",
+            "especificacoes": {
+              "titulo": "Sistema para Análise de Biodiesel",
+              "itens": [
+                "Solução SCION para análises de biodiesel.",
+                "Configuração apresentada no catálogo geral de equipamentos 2026."
+              ],
+              "resumo": "Sistema dedicado às análises de biodiesel."
+            }
           }
         ]
       },
@@ -475,35 +568,55 @@
         "id": "ckic",
         "nome": "CKIC",
         "logo": "/logos/ckic-logo.jpg",
-        "catalogo": null,
+        "catalogo": "/catalogos/equipamentos-geral-outubro-2026.pdf",
         "produtos": [
           {
-            "nome": "Equipamento de Análise CKIC",
-            "imagem": "/produtos/ckic/ckic-equipamento-1.jpg",
-            "descricaoImagem": null
+            "nome": "Analisador Automático de Umidade 5E-MW6522 / 5E-MW6536",
+            "imagem": "/produtos/ckic/5e-mw6522-6536-white.jpeg",
+            "descricaoImagem": "/folders/equipamentos-2026-junho/page-54.png"
           },
           {
-            "nome": "Sistema de Digestão por Micro-ondas 5E-MW6522",
-            "imagem": "/produtos/ckic/ckic-5e-mw6522.jpg",
-            "descricaoImagem": null
+            "nome": "Analisador Automático de Umidade 5E-MW6513",
+            "imagem": "/produtos/ckic/5e-mw6513-white.jpeg",
+            "descricaoImagem": "/folders/equipamentos-2026-junho/page-55.png"
           }
         ]
-      }
-    ]
-  },
-  {
-    "categoria": "Fabricação Própria",
-    "marcas": [
+      },
       {
-        "id": "icr3",
-        "nome": "ICR3",
-        "logo": "/logos/Logo.jpeg",
-        "catalogo": "/catalogos/icr3.pdf",
+        "id": "iludest",
+        "nome": "ILUDEST",
+        "logo": "/logos/iludest.jpeg",
+        "catalogo": "/catalogos/iludest.pdf",
         "produtos": [
           {
-            "nome": "ICR BC1",
-            "imagem": "/produtos/icr3/Banho icr3 - icr-bc1 .webp",
-            "descricaoImagem": "/descricao/icr3/13.webp"
+            "nome": "Sistema de Destilação TBP e Potstill Integrado",
+            "imagem": "/produtos/iludest/tbp-potstill.jpeg",
+            "descricaoImagem": "/descricao/iludest/tbp-potstill.png"
+          },
+          {
+            "nome": "Sistema de Retificação DN80 para Treinamento",
+            "imagem": "/produtos/iludest/dn80.jpeg",
+            "descricaoImagem": "/descricao/iludest/dn80.png"
+          },
+          {
+            "nome": "Evaporador de Caminho Curto KV 80",
+            "imagem": "/produtos/iludest/kv80.jpeg",
+            "descricaoImagem": "/descricao/iludest/kv80.png"
+          },
+          {
+            "nome": "Sistema Automatizado de Destilação de Petróleo Bruto I-Fischer DIST D-2892 MC",
+            "imagem": "/produtos/iludest/d2892.jpeg",
+            "descricaoImagem": "/descricao/iludest/d2892.png"
+          },
+          {
+            "nome": "Sistema de Destilação HV Totalmente Automático I-Fischer DIST D-5236 CC/HV",
+            "imagem": "/produtos/iludest/d5236.jpeg",
+            "descricaoImagem": "/descricao/iludest/d5236.png"
+          },
+          {
+            "nome": "Sistema de Ponto de Ebulição e Análise de Destilação DIST D-1160 CC",
+            "imagem": "/produtos/iludest/d1160.jpeg",
+            "descricaoImagem": "/folders/equipamentos-2026-junho/page-67.png"
           }
         ]
       }

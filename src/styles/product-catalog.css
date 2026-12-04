@@ -1,0 +1,22 @@
+.product-catalog-link {
+  width: 100%;
+  min-height: 42px;
+  margin-top: 9px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--green-dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.product-catalog-link:hover {
+  border-color: var(--green);
+  background: var(--green-pale);
+  transform: translateY(-2px);
+}
+
+.product-catalog-link svg { width: 11px; }

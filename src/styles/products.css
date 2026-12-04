@@ -4,6 +4,13 @@
 
 @media(min-width:921px){.brand-products-copy h1{font-size:clamp(2.8rem,4.2vw,4.15rem)}.products-heading h2,.products-support h2{font-size:clamp(2.15rem,3vw,3rem)}}
 
+/* Oculta apenas os QR Codes incorporados às fichas novas */
+.produto-image-wrap,.produto-imagem{background:#fff}
+.product-modal-viewport .product-spec-sheet{position:relative;flex:0 0 auto;margin:0 auto;transition:width .2s}
+.product-modal-viewport .product-spec-sheet img{display:block;width:100%;max-width:none;height:auto;margin:0}
+.produto-imagem{transform:scale(var(--produto-scale,1))}.produto-card:hover .produto-imagem{transform:scale(calc(var(--produto-scale,1) * 1.035))}.product-spec-sheet--content{min-width:660px}.product-spec-content{min-height:930px;padding:70px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;background:#fff;color:var(--ink)}.product-spec-copy h3{max-width:520px;margin:12px 0 14px;font-size:2.7rem;line-height:1.02;letter-spacing:-.045em}.product-spec-brand{color:var(--green-dark);font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.product-spec-model{margin:0;color:var(--muted);font-size:1.15rem;font-weight:700}.product-spec-standard{display:inline-block;margin:10px 0 28px;padding:7px 11px;border-radius:7px;background:var(--green-pale);color:var(--green-dark);font-weight:800}.product-spec-copy h4{margin:0 0 12px;color:var(--green-dark);font-size:1rem;text-transform:uppercase;letter-spacing:.1em}.product-spec-copy ul{margin:0;padding-left:20px;display:grid;gap:10px;line-height:1.45}.product-spec-summary{margin:30px 0 0;padding-top:22px;border-top:1px solid var(--line);font-weight:650;line-height:1.55}.product-spec-product{padding:28px;display:grid;place-items:center;border-radius:18px;background:#fff}.product-spec-product img{width:100%!important;max-height:560px!important;object-fit:contain}
+.product-spec-qr-cover{position:absolute;z-index:1;top:2.5%;right:2%;width:24.5%;height:18%;background:#fff;border-radius:2px}
+
 /* Assinatura compacta da marca no cabeçalho */
 .brand-products-hero{padding:58px 24px}
 .brand-products-hero-inner{grid-template-columns:1.3fr .7fr;gap:70px}
@@ -28,3 +35,4 @@
 @media(max-width:900px){.brand-products-hero::before{width:100%;opacity:.7}.brand-logo-panel{height:145px;justify-self:start;padding:15px 0}.brand-logo-panel img{max-width:220px}}
 
 .brand-products-hero::before{display:none}
+
