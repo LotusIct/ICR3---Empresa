@@ -214,7 +214,7 @@
         "id": "zahm",
         "nome": "ZAHM & NAGEL Company Incorporated",
         "logo": "/logos/Logo zahm .png",
-        "catalogo": "/catalogos/equipamentos-geral-outubro-2026.pdf",
+        "catalogo": "/catalogos/catalogo-geral-equipamentos-2026.pdf",
         "produtos": [
           {
             "nome": "Analisador de Carbonatação em Tanques Zahm SS-60",
@@ -511,7 +511,7 @@
         "id": "scion",
         "nome": "SCION Instruments",
         "logo": "/logos/scion-logo.jpg",
-        "catalogo": "/catalogos/equipamentos-geral-outubro-2026.pdf",
+        "catalogo": "/catalogos/catalogo-geral-equipamentos-2026.pdf",
         "produtos": [
           {
             "nome": "Cromatógrafo a Gás SCION 8300 GC",
@@ -568,7 +568,7 @@
         "id": "ckic",
         "nome": "CKIC",
         "logo": "/logos/ckic-logo.jpg",
-        "catalogo": "/catalogos/equipamentos-geral-outubro-2026.pdf",
+        "catalogo": "/catalogos/catalogo-geral-equipamentos-2026.pdf",
         "produtos": [
           {
             "nome": "Analisador Automático de Umidade 5E-MW6522 / 5E-MW6536",

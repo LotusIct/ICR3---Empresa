@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { FaArrowLeft, FaDownload, FaSearch } from 'react-icons/fa';
-import categorias from '../data/marcas.json';
+import categorias from '../data/marcas';
 import { folderIndividual2026 } from '../data/foldersEquipamentos2026';
 import '../styles/products.css';
 import '../styles/product-catalog.css';

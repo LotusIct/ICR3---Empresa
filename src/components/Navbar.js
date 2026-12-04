@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import '../styles/Navbar.css';
 import logo from '../assets/Logo.jpeg';
-import marcas from '../data/marcas.json';
+import marcas from '../data/marcas';
 import { FaInstagram, FaLinkedin, FaWhatsapp, FaBars, FaTimes, FaChevronDown, FaChevronRight, FaArrowLeft } from 'react-icons/fa';
 
 const priority = ['tanaka', 'cannon', 'cfr', 'kem'];

@@ -10,7 +10,7 @@ const paginasPorMarca = {
   scion: [56, 57, 58],
   zahm: [59, 62, 61, 60],
   iludest: [68, 69, 70, 71, 72, 67],
-  roget: [75, 73, 74],
+  // roget: [75, 73, 74], // Roget oculta; preservar páginas para reativação futura.
   sineo: [],
   hanon: [null, 78, 79, 80, 81, null, 82, 83, 84, 87, 85, 86],
 };

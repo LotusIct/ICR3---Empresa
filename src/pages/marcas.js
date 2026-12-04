@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FaCheck, FaChevronDown, FaDownload } from 'react-icons/fa';
-import categorias from '../data/marcas.json';
+import categorias from '../data/marcas';
 import '../styles/marcas.css';
 
 const allBrands = categorias.flatMap(({ categoria, marcas }) => marcas.map((marca) => ({ ...marca, categoria })));
@@ -44,7 +44,7 @@ export default function Marcas() {
       <section className="catalogos-feature">
         <div><span className="section-kicker">Materiais técnicos</span><h2>Catálogos ICR3</h2><p>Consulte nosso portfólio completo de equipamentos e materiais de referência certificados.</p></div>
         <div className="catalogos-actions">
-          <a href="/catalogos/equipamentos-geral-outubro-2026.pdf" target="_blank" rel="noopener noreferrer">Catálogo de equipamentos <span>↗</span></a>
+          <a href="/catalogos/catalogo-geral-equipamentos-2026.pdf" target="_blank" rel="noopener noreferrer">Catálogo de equipamentos <span>↗</span></a>
           <a href="/catalogos/CATÁLOGO MRC - ARO e CANNON.pdf.pdf" target="_blank" rel="noopener noreferrer">Catálogo MRC <span>↗</span></a>
         </div>
       </section>

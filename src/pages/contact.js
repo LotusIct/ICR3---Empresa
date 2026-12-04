@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import '../styles/contact.css';
 import emailjs from 'emailjs-com';
 import { FaEnvelope, FaMapMarkerAlt, FaPhoneAlt, FaWhatsapp } from 'react-icons/fa';
-import categorias from '../data/marcas.json';
+import categorias from '../data/marcas';
 
 
 export default function ContactForm() {
